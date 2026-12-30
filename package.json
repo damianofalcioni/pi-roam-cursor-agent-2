@@ -1,0 +1,43 @@
+{
+  "name": "pi-roam-cursor-agent-2",
+  "version": "0.1.0",
+  "description": "Use Cursor Agent models and Cursor OAuth in Pi Roam.",
+  "author": "Damiano Falcioni",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/damianofalcioni/pi-roam-cursor-agent-2.git"
+  },
+  "homepage": "https://github.com/damianofalcioni/pi-roam-cursor-agent-2#readme",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-roam-plugin"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.12.0"
+  },
+  "exports": {
+    "./contract": "./contract.ts"
+  },
+  "engines": {
+    "node": ">=26.15.1"
+  },
+  "files": [
+    "plugin.json",
+    "*.ts",
+    "*.tsx",
+    "cursor/",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "1.10.0",
+    "@connectrpc/connect": "1.7.0",
+    "@connectrpc/connect-node": "1.7.0"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-roam": "1.12.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "local.cursor-agent",
+  "version": "0.1.0",
+  "title": "Cursor Agent",
+  "description": "Use Cursor Agent models and Cursor OAuth in Pi Roam.",
+  "requires": [
+    "pi.auth",
+    "pi.providers",
+    "pi.secrets"
+  ]
+}
